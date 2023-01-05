@@ -36,7 +36,6 @@ If IGM is deemed unusable:
 
 ## Task Scheduler
  - Responsible for managing the task configurations
- - Triggering tasks
 
 ### Task Configuration format
 
@@ -76,7 +75,10 @@ If IGM is deemed unusable:
 ### Task Format
 
 ## Task Manager
- - Manage the task trough out the whole cycle
+ - Responsible for triggering automatic tasks
+   - Check if there are any tasks to be run based on valid task scheduler configurations
+   - Check if there are any event that should trigger a task to be run
+ - Manage and monitore the task trough out the task life cycle cycle
 
 ## Metadata and Data Storage
 This system consists of two separate but integrates systems:
