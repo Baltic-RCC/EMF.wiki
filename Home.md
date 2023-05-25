@@ -11,6 +11,7 @@ Gitflow is an alternative Git branching model that involves the use of feature b
   * Hotfix - branches are used to quickly patch production releases. They are based on `main` branch. As soon as the fix is complete, it should be merged into both `main` and `dev`.
   * Or any other ad-hoc purpose branch.
 
+![gitflow](https://github.com/Baltic-RCC/EMF/assets/61706345/3847483a-e1b8-491b-99eb-7b3c0244c47e)
 
 ## Branch naming convention
 * Start branch name with group word like **bug** or **WIP (work-in-progress)**; e.g. `bug-logo-alignment-issue`
