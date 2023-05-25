@@ -1,7 +1,7 @@
-## Gitflow branching strategy
+# Gitflow branching strategy
 Gitflow is an alternative Git branching model that involves the use of feature branches and multiple primary branches. Under this model, developers create a feature branch and delay merging it to the main trunk branch until the feature is complete.
 
-### Branch types
+## Branch types
 * Regular branches:
   * Main/master - branch stores the official release history (convenient tag all commits with version number).
   * Dev - branch serves as an integration branch for features.
@@ -11,9 +11,7 @@ Gitflow is an alternative Git branching model that involves the use of feature b
   * Hotfix - branches are used to quickly patch production releases. They are based on `main` branch. As soon as the fix is complete, it should be merged into both `main` and `dev`.
   * Or any other ad-hoc purpose branch.
 
-
-
-### Branch naming convention
+## Branch naming convention
 * Start branch name with group word like **bug** or **WIP (work-in-progress)**; e.g. `bug-logo-alignment-issue`
 * Use Unique ID in branch names if issue tracking system is used; e.g. `wip-8712-add-testing-module`
 * Use **Hyphen (-)** separators that will increases the readability and helps to avoid confusion
