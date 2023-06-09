@@ -1,4 +1,4 @@
-# Folder Structure
+# Project Folder Structure
 ```
 ├── src
 │   ├── task_generator
