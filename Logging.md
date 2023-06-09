@@ -1,4 +1,4 @@
-# Logging Principles
+# Logging
 
 ## Logging setup
 
