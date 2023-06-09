@@ -2,19 +2,61 @@
 
 ## Logging setup
 
-Each module needs to have logger initiated
+* Each module needs to have logger initiated
 
 ```python
 import logging
 
-logger = logging.getLogger(__main__)
+logger = logging.getLogger(__name__)
 ```
+
+* Modules themselves shall not configure logger in the main code, for testing it is recommended to configure logger in the end of the module
+```python
+if __name__ == "__main__":
+    import sys
+    logging.basicConfig(
+        format='%(levelname)-10s %(asctime)s.%(msecs)03d %(name)-30s %(funcName)-35s %(lineno)-5d: %(message)s',
+        datefmt='%Y-%m-%dT%H:%M:%S',
+        level=logging.INFO,
+        handlers=[logging.StreamHandler(sys.stdout)]
+    )
+```
+
+* Main services and processes should use custom logger class and initiate logging as follows
+
+TODO - update to more relevant example
+```python
+if __name__ == '__main__':
+
+    time_horizon = settings.cgm_time_horizon
+    scenario_date = settings.cgm_scenario_date
+    version = settings.cgm_version
+
+    import custom_logger
+
+    custom_logger.customConfig(elk_server=settings.elk_server,
+                               index=settings.elk_logging_index,
+                               extra={"time_horizon": time_horizon,
+                                      "scenario_date": scenario_date,
+                                      "version": version,
+                                      "merge_type": settings.cgm_area,
+                                      "task_id": str(uuid4())})
+```
+
+It is possible to add additional metadata to custom_logger:
+1. On initialization, pass dictionary to extra [example: Above]
+2. Once initialised [example: log_handler.extra["scenario_date"] = scenario_date.strftime("%Y-%m-%dT%H:%M")]
+3. On each log entry, passing dictionary to extra
 
 
 
 ## Business process monitoring
 
-To be able to follow business process following fields must be added to log entries
+### Business metadata
+All metadata from task object should be added to the logging as extra
+
+
+### Lifecycle monitoring 
 
 - process_id:
 	- persistent in time and fixed in settings
@@ -36,4 +78,3 @@ To be able to follow business process following fields must be added to log entr
 	- generated on the go, UUID4.
 	- Example: All activity for a single Scenario Time within a given job is a task
 	- Purpose: Get all logs for a specific task
-``
