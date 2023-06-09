@@ -1,4 +1,6 @@
-# Project Folder Structure
+# Source Code Management
+
+## Project Folder Structure
 ```
 ├── src
 │   ├── task_generator
@@ -41,10 +43,23 @@
 └── .gitignore
 ```
 
-# Branching guidelines
+## Commit Recommendations
+
+1. **Pull code regularly:** Before starting work and adding commits, make sure that codebase is up to date.
+
+1. **Keep commits atomic:** Each commit should represent a single logical change or feature. Avoid mixing unrelated changes in a single commit.
+
+1. **Summarize the change in the first line:** The first line of the commit message should provide a concise summary of the change. It should be meaningful on its own and give a high-level overview of the modification.
+
+1. **Reference relevant issues or tickets:** If your project uses an issue tracking system or ticketing system, consider referencing the relevant issue or ticket number in the commit message. This helps with traceability and provides context.
+
+1. **Avoid committing incomplete work:** Try to avoid committing incomplete or work-in-progress changes. It's best to ensure that your code is in a functional and tested state before creating a commit.
+
+
+## Branching guidelines
 Gitflow is an alternative Git branching model that involves the use of feature branches and multiple primary branches. Under this model, developers create a feature branch and delay merging it to the main trunk branch until the feature is complete.
 
-## Branch types
+### Branch types
 * Regular branches:
   * `main`/`master` - branch stores the official release history (convenient tag all commits with version number).
   * `dev` - branch serves as an integration branch for features.
@@ -56,7 +71,7 @@ Gitflow is an alternative Git branching model that involves the use of feature b
 
 ![gitflow](https://github.com/Baltic-RCC/EMF/assets/61706345/3847483a-e1b8-491b-99eb-7b3c0244c47e)
 
-## Branch naming convention
+### Branch naming convention
 * Start branch name with group word like **bug** or **WIP (work-in-progress)**; e.g. `bug-logo-alignment-issue`
 * Use Unique ID in branch names if issue tracking system is used; e.g. `wip-8712-add-testing-module`
 * Use **Hyphen (-)** separators that will increases the readability and helps to avoid confusion
