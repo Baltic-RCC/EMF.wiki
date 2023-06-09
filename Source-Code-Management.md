@@ -43,7 +43,7 @@
 └── .gitignore
 ```
 
-## Commit Recommendations
+## Commit Guidelines
 
 * **Pull code regularly:** Before starting work and adding commits, make sure that codebase is up to date.
 
@@ -56,7 +56,7 @@
 * **Avoid committing incomplete work:** Try to avoid committing incomplete or work-in-progress changes. It's best to ensure that your code is in a functional and tested state before creating a commit.
 
 
-## Branching guidelines
+## Branching Guidelines
 Gitflow is an alternative Git branching model that involves the use of feature branches and multiple primary branches. Under this model, developers create a feature branch and delay merging it to the main trunk branch until the feature is complete.
 
 ### Branch types
