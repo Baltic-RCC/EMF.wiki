@@ -1,3 +1,46 @@
+# Folder Structure
+```
+├── src
+│   ├── task_generator
+│   ├── loadflow_engine
+│   │   ├── model_validator
+│   │   ├── model_merger
+│   │   └── model_scaler
+│   ├── model_publisher
+│   ├── report_publisher
+│   └── common
+│       ├── settings_module
+│       ├── logging_module
+│       ├── xslt_engine
+│       └── integrations
+│           ├── opdm
+│           ├── qas
+│           ├── minio
+│           └── elastic
+├── docker
+│   ├── task_genrator
+│   ├── model_validator
+│   ├── model_merger
+│   ├── model_scaler
+│   ├── model_publisher
+│   ├── report_publisher
+│   ├── model_retriever (OPDM -> ELK/MINIO)
+│   └── schedule_retriever (EDX -> ELK/MINIO)
+├── config
+│   ├── task_genrator
+│   ├── model_validator
+│   ├── model_merger
+│   ├── model_scaler
+│   ├── model_publisher
+│   ├── report_publisher
+│   ├── model_retriever (OPDM -> ELK/MINIO)
+│   └── schedule_retriever (EDX -> ELK/MINIO)
+├── package.json
+├── package-lock.json
+├── readme.txt
+└── .gitignore
+```
+
 # Branching guidelines
 Gitflow is an alternative Git branching model that involves the use of feature branches and multiple primary branches. Under this model, developers create a feature branch and delay merging it to the main trunk branch until the feature is complete.
 
