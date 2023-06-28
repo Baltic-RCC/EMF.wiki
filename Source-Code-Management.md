@@ -13,6 +13,7 @@
 │   ├── model_retriever (OPDM -> ELK/MINIO)
 │   ├── schedule_retriever (EDX -> ELK/MINIO)
 │   └── common
+│       ├── schemas
 │       ├── settings_module
 │       ├── logging_module
 │       ├── xslt_engine
