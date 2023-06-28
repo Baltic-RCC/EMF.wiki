@@ -10,36 +10,37 @@
 │   │   └── model_scaler
 │   ├── model_publisher
 │   ├── report_publisher
+│   ├── model_retriever (OPDM -> ELK/MINIO)
+│   ├── schedule_retriever (EDX -> ELK/MINIO)
 │   └── common
 │       ├── settings_module
 │       ├── logging_module
 │       ├── xslt_engine
 │       └── integrations
 │           ├── opdm
+│           ├── edx
 │           ├── qas
 │           ├── minio
 │           └── elastic
 ├── docker
 │   ├── task_genrator
-│   ├── model_validator
-│   ├── model_merger
-│   ├── model_scaler
+│   ├── igm_worker (load and validate) 
+│   ├── cgm_worker (load/merge and scale)
 │   ├── model_publisher
 │   ├── report_publisher
 │   ├── model_retriever (OPDM -> ELK/MINIO)
 │   └── schedule_retriever (EDX -> ELK/MINIO)
 ├── config
 │   ├── task_genrator
-│   ├── model_validator
-│   ├── model_merger
-│   ├── model_scaler
+│   ├── igm_worker (load and validate) 
+│   ├── cgm_worker (load/merge and scale)
 │   ├── model_publisher
 │   ├── report_publisher
 │   ├── model_retriever (OPDM -> ELK/MINIO)
 │   └── schedule_retriever (EDX -> ELK/MINIO)
-├── package.json
-├── package-lock.json
-├── readme.txt
+├── package
+├── package-lock
+├── readme.md
 └── .gitignore
 ```
 
