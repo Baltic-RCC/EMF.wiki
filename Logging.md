@@ -78,3 +78,4 @@ All metadata from task object should be added to the logging as extra
 	- generated on the go, UUID4.
 	- Example: All activity for a single Scenario Time within a given job is a task
 	- Purpose: Get all logs for a specific task
+	- TODO: Should we have parent_task_id(s) to link tasks with each other (replicate OpenTelemetry span and parent span logic)
