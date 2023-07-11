@@ -2,7 +2,7 @@
 
 ## Project Folder Structure
 ```
-├── src
+├── emf
 │   ├── task_generator
 │   ├── loadflow_tool
 │   │   ├── model_validator
@@ -17,6 +17,7 @@
 │       ├── settings_module
 │       ├── logging_module
 │       ├── xslt_engine
+│       ├── converters
 │       └── integrations
 │           ├── opdm
 │           ├── edx
@@ -40,8 +41,8 @@
 │   ├── report_publisher
 │   ├── model_retriever (OPDM -> ELK/MINIO)
 │   └── schedule_retriever (EDX -> ELK/MINIO)
-├── package
-├── package-lock
+├── Pipfile
+├── Pipfile.lock
 ├── readme.md
 └── .gitignore
 ```
