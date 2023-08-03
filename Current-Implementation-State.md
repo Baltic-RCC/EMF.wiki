@@ -20,5 +20,5 @@
 3. For Areas EIC not available - TODO
 4. Merged export not available (1xSV and Nx(EQ, SSH, TP)), needs additional post processing - TODO
 5. Mapping of all EMF LF settings to LF settings not 1:1
-6. Form PF results no island identification and island size, needs additional post processing
-7. Not all IGM-s could solved, needs investigation (both model and PF settings) - TODO 
+6. Form LF results no island identification and island size, needs additional post processing
+7. Not all IGM-s could solved, needs investigation (both model and LF settings) - TODO 
