@@ -1,4 +1,3 @@
-   
 Role:  Project Lead - Veiko Aunapuu
 Responsibilities:
 *    Setting project goals and milestones.
@@ -20,8 +19,18 @@ Responsibilities:
 * Allocating resources for project needs.
 * Ensuring efficient resource utilization.
 
+Active project members:
+1. Veiko Aunapuu, Baltic RCC (with voting right)
+2. Kristjan Vilgo, Baltic RCC  (with voting right)
+3. Tobias Berger, Associmates  (with voting right)
+4. Max Werner, Associmates
+4. Gintautas Poderys, Baltic RCC 
+5. Matīss Kļaviņš, Baltic RCC 
+6. Martynas Karobcikas, Baltic RCC 
+
+
 Decision-Making Process:
-Collaborative Decision-Making: For most decisions, a collaborative approach should be encouraged, involving input from all team members.
+Collaborative Decision-Making: For most decisions, a collaborative approach should be encouraged, involving input from all team members with voting rights.
 Major Decisions: In cases where a major decision needs to be made, a simple voting system can be implemented, with each member having an equal vote. The Project Lead serves as a tiebreaker if needed.
 Transparency: All decisions and discussions should be transparent and documented for the benefit of the community.
 
