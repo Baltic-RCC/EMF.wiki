@@ -50,3 +50,17 @@ To be added to any communication please contact us via: veiko.aunapuu@baltic-rcc
 Review and Adaptation:
 Regularly review the governance structure and make adjustments based on the evolving needs of the project and community.
 This structure provides a balance between centralized decision-making, community engagement, and resource management. Adjustments can be made based on the specific needs and dynamics of the project. Review and update of governance shall be discussed at every Open Milestone review meeting (quaterly)
+
+# Contributing as a Non-Member
+
+Non-members can contribute by using the project's code and reporting issues.
+Code Usage
+*     Clone the repository to your local machine: git clone https://github.com/your-username/project-name.git
+*     Integrate the code into your project as needed.
+*     Respect the project's license and include proper attribution.
+
+Issue Reporting
+
+*     Check existing issues to avoid duplicates.
+*     Open a new issue with a clear title and description.
+*     Include relevant details, such as operating system, version numbers, and steps to reproduce the issue.
