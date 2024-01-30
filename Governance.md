@@ -1,3 +1,4 @@
+# Governance
 Role:  Project Lead - [Veiko Aunapuu](https://www.linkedin.com/in/veiko-aunapuu-805258134/)
 Responsibilities:
 *    Setting project goals and milestones.
@@ -54,13 +55,12 @@ This structure provides a balance between centralized decision-making, community
 # Contributing as a Non-Member
 
 Non-members can contribute by using the project's code and reporting issues.
-Code Usage
-*     Clone the repository to your local machine: git clone https://github.com/your-username/project-name.git
-*     Integrate the code into your project as needed.
-*     Respect the project's license and include proper attribution.
+Code Usage:
+* Clone the repository to your local machine: git clone https://github.com/Baltic-RCC/EMF.git
+* Integrate the code into your project as needed (note the README for stack requirements https://github.com/Baltic-RCC/EMF/blob/main/README.md)
+* Respect the project's license and include proper attribution.
 
-Issue Reporting
-
-*     Check existing issues to avoid duplicates.
-*     Open a new issue with a clear title and description.
-*     Include relevant details, such as operating system, version numbers, and steps to reproduce the issue.
+Issue Reporting:
+* Check existing issues to avoid duplicates.
+* Open a new issue with a clear title and description.
+* Include relevant details, such as operating system, version numbers, and steps to reproduce the issue.
