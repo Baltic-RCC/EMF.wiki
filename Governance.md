@@ -1,4 +1,4 @@
-Role:  Project Lead - Veiko Aunapuu
+Role:  Project Lead - [Veiko Aunapuu](https://www.linkedin.com/in/veiko-aunapuu-805258134/)
 Responsibilities:
 *    Setting project goals and milestones.
 *    Coordinating communication between team members.
@@ -40,7 +40,7 @@ Resources provided by the sponsoring organization should be allocated based on p
 Communication:
 Regular team meetings to discuss progress, challenges, and upcoming tasks.
 Open and transparent communication with the community through public forums and mailing lists.
-Main communication channel is teams:
+Main communication channels are:
 1. For development daily standups is being organised by technical lead
 2. Goal review and sprint priority review bi-weekly calls
 3. Open milestone review (quaterly) for non-project members is notified via emailing list. 
