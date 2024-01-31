@@ -1,4 +1,10 @@
 # 2024
+
+Main goals 2024:
+1. CGM delivery
+2. RMM delivery
+3. Refactor and optimization
+
 ```mermaid
 gantt
     title EMF OS
