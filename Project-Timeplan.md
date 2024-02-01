@@ -22,8 +22,9 @@ gantt
     dateFormat YYYY-MM-DD
     section CGM delivery
         IGM validator          :a1, 2024-02-01, 14d
-        OPDM replacement with ELK/Minio     :a2,after a1, 20d
-        QAS report XSLT        :a3, 2024-02-01, 14d 
+        ELK/Minio storage      :a1.1, 2024-02-01, 14d
+        RabbitMQ inclusion      :a1.2, 2024-02-01, 14d
+        QAS report XSLT        :a3, after a1.1, 14d 
         Rabbit for QAS reporting :a4,after a3, 14d
         Initial merging process :a5,after a2, 14d 
         Start of stability phase :a6, after a5, 4w
