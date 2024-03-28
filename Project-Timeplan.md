@@ -1,7 +1,7 @@
 # 2024
 
 ### Development timeline for Q1 and Q2 2024:
-![timeline drawio_2802](https://github.com/Baltic-RCC/EMF/assets/23611937/4ba97961-3b48-4ff5-9ee2-a94203fb0bed)
+![timeline drawio(2)](https://github.com/Baltic-RCC/EMF/assets/23611937/b269831b-6f96-4ec6-b278-aa9acebe5789)
 
 
 ### Module overview:
