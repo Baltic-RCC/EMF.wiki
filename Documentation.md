@@ -21,6 +21,8 @@ This setting allows the application to retrieve data stored locally on your comp
 
 Step 4: Specify Data Source and Destination
 The data for this validation session will be retrieved from an external source. 
+Step 5: Specifying the Study Folder
+The folder_to_study parameter is crucial as it directs the Validator to the specific folder where the data models are stored. If you want to test a different set of models, you need to change this parameter.
 From following URL:
 
 https://www.entsoe.eu/Documents/CIM_documents/Grid_Model_CIM/QoCDC_v3.2.1_test_models.zip
@@ -47,14 +49,7 @@ Step 5: Run the Validator
 Execute the validation process by running the Validator.
 Note: The first run might take some time as it involves data downloading and processing.
 
-Step 6: Specifying the Study Folder
-The folder_to_study parameter is crucial as it directs the Validator to the specific folder where the data models are stored. If you want to test a different set of models, you need to change this parameter.
 
-or you can indicate IGM and BD:
-
-folder_to_study = ['CGMES_v2.4.15_MicroGridTestConfiguration_T1_BE_Complete_v2',
-                   'CGMES_v2.4.15_MicroGridTestConfiguration_T1_NL_Complete_v2',
-                   'Type1_T1/CGMES_v2.4.15_MicroGridTestConfiguration_BD_v2']
 Tips:
 Ensure you have stable internet connectivity for downloading the data.
 Double-check the path where data is saved to avoid errors in file retrieval.
