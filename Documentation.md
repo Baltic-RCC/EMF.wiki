@@ -18,11 +18,26 @@ In the Validator settings, you need to specify where to load the data from:
 Find the parameter **load_data_from_local_storage.**
 Set it to **True. **
 This setting allows the application to retrieve data stored locally on your computer.
+
 Step 4: Specify Data Source and Destination
 The data for this validation session will be retrieved from an external source. 
 From following URL:
 
 https://www.entsoe.eu/Documents/CIM_documents/Grid_Model_CIM/QoCDC_v3.2.1_test_models.zip
+
+For example, to test the models in the 'TC4_T1_Conform/Initial' directory, set:
+
+folder_to_study = 'TC4_T1_Conform/Initial'
+
+You can change source link in "validator.properties" to
+
+https://www.entsoe.eu/Documents/CIM_documents/Grid_Model_CIM/TestConfigurations_packageCASv2.0.zip
+
+indicate IGM and BD:
+
+folder_to_study = ['CGMES_v2.4.15_MicroGridTestConfiguration_T1_BE_Complete_v2',
+                   'CGMES_v2.4.15_MicroGridTestConfiguration_T1_NL_Complete_v2',
+                   'Type1_T1/CGMES_v2.4.15_MicroGridTestConfiguration_BD_v2']
 
 Data should be saved locally on your computer:
 
@@ -34,9 +49,6 @@ Note: The first run might take some time as it involves data downloading and pro
 
 Step 6: Specifying the Study Folder
 The folder_to_study parameter is crucial as it directs the Validator to the specific folder where the data models are stored. If you want to test a different set of models, you need to change this parameter.
-For example, to test the models in the 'TC4_T1_Conform/Initial' directory, set:
-
-folder_to_study = 'TC4_T1_Conform/Initial'
 
 or you can indicate IGM and BD:
 
