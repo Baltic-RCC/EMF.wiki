@@ -31,12 +31,18 @@ C:\..\emf\loadflow_tool\example_models
 Step 5: Run the Validator
 Execute the validation process by running the Validator.
 Note: The first run might take some time as it involves data downloading and processing.
+
 Step 6: Specifying the Study Folder
 The folder_to_study parameter is crucial as it directs the Validator to the specific folder where the data models are stored. If you want to test a different set of models, you need to change this parameter.
 For example, to test the models in the 'TC4_T1_Conform/Initial' directory, set:
 
 folder_to_study = 'TC4_T1_Conform/Initial'
 
+or you can indicate IGM and BD:
+
+folder_to_study = ['CGMES_v2.4.15_MicroGridTestConfiguration_T1_BE_Complete_v2',
+                   'CGMES_v2.4.15_MicroGridTestConfiguration_T1_NL_Complete_v2',
+                   'Type1_T1/CGMES_v2.4.15_MicroGridTestConfiguration_BD_v2']
 Tips:
 Ensure you have stable internet connectivity for downloading the data.
 Double-check the path where data is saved to avoid errors in file retrieval.
