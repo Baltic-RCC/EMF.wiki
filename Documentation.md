@@ -48,3 +48,7 @@ Ensure you have stable internet connectivity for downloading the data.
 Double-check the path where data is saved to avoid errors in file retrieval.
 Change the folder_to_study as required for different sets of data to efficiently manage multiple validations.
 This tutorial guides you through using the Validator tool within EMF_OS to validate electrical grid models, ideal for ensuring that the models conform to the required standards and perform as expected.
+
+![local_files_validator (1)](https://github.com/Baltic-RCC/EMF/assets/136691671/d3f64ca1-0dba-48a6-a4c6-0b5daa2d4256)
+
+
