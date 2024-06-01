@@ -28,9 +28,9 @@ gantt
 
     section Milestones
     RMM Merging possible       :milestone, 2024-05-28, 1d
-    RMM ACC Merge running      :milestone, 2024-06-03, 1d
-    CGM ACC Merge + Report      :milestone, 2024-06-17, 1d
-    CGM ACC Scale + Replace     :milestone, 2024-07-01, 1d
+    M6: RMM ACC Merge running      :milestone, 2024-06-03, 1d
+    M7: CGM ACC Merge + Report      :milestone, 2024-06-17, 1d
+    M8: CGM ACC Scale + Replace     :milestone, 2024-07-01, 1d
 ```
 
 ### Module overview:
