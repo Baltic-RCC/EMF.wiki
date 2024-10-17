@@ -23,7 +23,7 @@ Responsibilities:
 Active project members:
 1. Veiko Aunapuu, Baltic RCC (with voting right)
 2. Kristjan Vilgo, Baltic RCC  (with voting right)
-3. Tobias Berger, Associmates  (with voting right)
+3. Tobias Berger, Associmates
 4. Max Werner, Associmates
 4. Gintautas Poderys, Baltic RCC 
 5. Matīss Kļaviņš, Baltic RCC 
