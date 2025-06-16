@@ -5,7 +5,7 @@ Responsibilities:
 *    Coordinating communication between team members.
 *    Making final decisions in case of deadlocks.
 
-Role: Technical Lead- Kristjan Vilgo
+Role: Technical Lead- Martynas Karobcikas
 Responsibilities:
 *    Guiding technical decisions and ensuring alignment with project goals.
 *    Reviewing and approving code contributions.
@@ -22,12 +22,10 @@ Responsibilities:
 
 Active project members:
 1. Veiko Aunapuu, Baltic RCC (with voting right)
-2. Kristjan Vilgo, Baltic RCC  (with voting right)
-3. Tobias Berger, Associmates
-4. Max Werner, Associmates
-4. Gintautas Poderys, Baltic RCC 
-5. Matīss Kļaviņš, Baltic RCC 
-6. Martynas Karobcikas, Baltic RCC 
+2. Gintautas Poderys, Baltic RCC 
+3. Matīss Kļaviņš, Baltic RCC 
+4. Martynas Karobcikas, Baltic RCC 
+5. Margus Rätsep, Baltic RCC
 
 
 Decision-Making Process:
