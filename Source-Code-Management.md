@@ -2,6 +2,7 @@
 
 ## Project Folder Structure
 ```
+├── .github/workflows
 ├── emf
 │   ├── task_generator
 │   ├── loadflow_tool
@@ -18,33 +19,30 @@
 │       ├── logging_module
 │       ├── xslt_engine
 │       ├── converters
+│       ├── helpers            <- shared domain logic; confirm exact name/contents
 │       └── integrations
 │           ├── opdm
 │           ├── edx
 │           ├── qas
 │           ├── minio
-│           └── elastic
+│           ├── elastic
+│           └── rabbit         <- not in the old tree, but workers talk to RabbitMQ through here
 ├── examples
 │   └── test_data
 ├── docker
-│   ├── task_genrator
-│   ├── igm_worker (load and validate) 
-│   ├── cgm_worker (load/merge and scale)
-│   ├── model_publisher
-│   ├── report_publisher
-│   ├── model_retriever (OPDM -> ELK/MINIO)
-│   └── schedule_retriever (EDX -> ELK/MINIO)
+│   └── ... (per-worker Dockerfiles, mirrors emf/ services)
 ├── config
-│   ├── task_genrator
-│   ├── igm_worker (load and validate) 
-│   ├── cgm_worker (load/merge and scale)
-│   ├── model_publisher
-│   ├── report_publisher
-│   ├── model_retriever (OPDM -> ELK/MINIO)
-│   └── schedule_retriever (EDX -> ELK/MINIO)
-├── Pipfile
-├── Pipfile.lock
-├── readme.md
+│   └── ... (per-worker *.properties, mirrors emf/ services)
+├── licenses
+├── scripts
+├── pyproject.toml
+├── uv.lock
+├── requirements.txt
+├── .python-version
+├── .gitlab-ci.yml
+├── DEPENDENCY_LICENSES.md
+├── LICENSE
+├── README.md
 └── .gitignore
 ```
 
