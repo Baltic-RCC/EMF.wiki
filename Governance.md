@@ -1,5 +1,5 @@
 # Governance
-Role:  Project Lead - [Veiko Aunapuu](https://www.linkedin.com/in/veiko-aunapuu-805258134/)
+Role:  Project Lead - [Gintautas Poderys](https://www.linkedin.com/in/gintautas-poderys/)
 Responsibilities:
 *    Setting project goals and milestones.
 *    Coordinating communication between team members.
@@ -11,7 +11,7 @@ Responsibilities:
 *    Reviewing and approving code contributions.
 *    Coordinating with contributors on technical matters.
 
-Role: Community Manager - Veiko Aunapuu
+Role: Community Manager - Paulius Cicėnas
 Responsibilities:
 * Encouraging community participation and contributions.
 * Managing communication channels (forums, mailing lists, etc.).
@@ -21,11 +21,11 @@ Responsibilities:
 * Ensuring efficient resource utilization.
 
 Active project members:
-1. Veiko Aunapuu, Baltic RCC (with voting right)
-2. Gintautas Poderys, Baltic RCC 
+1. Gintautas Poderys, Baltic RCC 
+2. Martynas Karobcikas, Baltic RCC
 3. Matīss Kļaviņš, Baltic RCC 
-4. Martynas Karobcikas, Baltic RCC 
-5. Margus Rätsep, Baltic RCC
+4. Piia Maria Tomberg, Baltic RCC
+5. Anete Egliene, Baltic RCC
 
 
 Decision-Making Process:
@@ -42,13 +42,13 @@ Open and transparent communication with the community through public forums and 
 Main communication channels are:
 1. For development daily standups is being organised by technical lead
 2. Goal review and sprint priority review bi-weekly calls
-3. Open milestone review (quaterly) for non-project members is notified via emailing list. 
+3. Open milestone review (yearly) for non-project members is notified via emailing list. 
 
-To be added to any communication please contact us via: veiko.aunapuu@baltic-rcc.eu or kristjan.vilgo@baltic-rcc.eu 
+To be added to any communication please contact us via: gintautas.poderys@baltic-rcc.eu, paulius.cicenas@baltic-rcc.eu or martynas.karobcikas@baltic-rcc.eu
 
 Review and Adaptation:
 Regularly review the governance structure and make adjustments based on the evolving needs of the project and community.
-This structure provides a balance between centralized decision-making, community engagement, and resource management. Adjustments can be made based on the specific needs and dynamics of the project. Review and update of governance shall be discussed at every Open Milestone review meeting (quaterly)
+This structure provides a balance between centralized decision-making, community engagement, and resource management. Adjustments can be made based on the specific needs and dynamics of the project. Review and update of governance shall be discussed at every Open Milestone review meeting (yearly)
 
 # Contributing as a Non-Member
 
